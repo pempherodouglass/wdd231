@@ -7,6 +7,7 @@
     }
 
     .header-top {
+        margin: 0;
         padding: 0.5rem 0;
     }
 
@@ -16,7 +17,7 @@
 
     nav {
         display: block;
-        background-color: var(--transparent);
+        background-color: transparent;
     }
 
     nav ul {
@@ -66,6 +67,7 @@
         grid-template-columns: 2fr 1fr;
     }
 
+    .spotlight-container,
     #spotlight-container {
         grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     }
