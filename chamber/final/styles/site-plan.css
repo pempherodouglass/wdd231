@@ -1,0 +1,33 @@
+:root {
+  --primary-color: #1f4e5f;
+  --accent-color: #d97706;
+  --bg-color: #f8fafc;
+  --text-color: #1e293b;
+  --heading-font: "Georgia", serif;
+  --body-font: "Arial", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 1.5rem;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--body-font);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--heading-font);
+  color: var(--primary-color);
+}
+
+section {
+  margin-bottom: 1.5rem;
+  border-left: 4px solid var(--accent-color);
+  padding-left: 1rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
