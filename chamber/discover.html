@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover | Lilongwe Chamber of Commerce</title>
+    <meta name="description" content="Discover local attractions, business hubs, and community highlights in Lilongwe, Malawi.">
+    <meta name="author" content="Pemphero Douglass">
+
+    <link rel="icon" href="favicon.ico">
+
+    <meta property="og:title" content="Discover | Lilongwe Chamber of Commerce">
+    <meta property="og:description" content="Explore local landmarks, cultural sites, and business areas across Lilongwe, Malawi.">
+    <meta property="og:image" content="https://pempherodouglass.github.io/wdd231/chamber/images/lilongwe.jpg">
+    <meta property="og:image:alt" content="Lilongwe Chamber of Commerce">
+    <meta property="og:url" content="https://github.io">
+    <meta property="og:site_name" content="Lilongwe Chamber of Commerce">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/discover.css">
+
+    <script type="module" src="scripts/discover.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="brand">
+                <img src="images/lilongwe.jpg" alt="Lilongwe Chamber of Commerce Logo" width="56" height="56">
+                <div class="brand-text">
+                    <span class="brand-title">Lilongwe</span>
+                    <span class="brand-subtitle">Chamber of Commerce</span>
+                </div>
+            </div>
+            <button id="menu-button" aria-label="Open Navigation Menu" aria-expanded="false">☰</button>
+        </div>
+        <nav id="primary-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="join.html">Join</a></li>
+                <li><a href="discover.html" class="active">Discover</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="discover-main">
+        <h1>Discover Lilongwe</h1>
+
+        <aside id="visitor-message" class="visitor-banner"></aside>
+
+        <section class="area-demographics">
+            <h2>About Lilongwe</h2>
+            <p>Lilongwe is the capital city of Malawi, located in the central region. It is the main center for government offices, banking, and trade in the country. The city is split into two main areas: the newer City Centre with modern offices and embassies, and Old Town, which is known for its busy markets, local shops, and restaurants.</p>
+            <ul>
+                <li><strong>Population:</strong> Over 1.1 million</li>
+                <li><strong>Main Sectors:</strong> Agriculture, Retail, Government, Tourism</li>
+                <li><strong>Climate:</strong> Subtropical highland (warm summers, mild dry winters)</li>
+            </ul>
+        </section>
+
+        <section id="discover-grid" class="discover-grid" aria-label="Lilongwe Attractions and Landmarks"></section>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p class="footer-heading">Lilongwe Chamber of Commerce</p>
+            <p>102 Capital City Way, Area 49</p>
+            <p>Lilongwe, Malawi</p>
+            <p>info@lilongwechamber.org</p>
+            <p>+265 1 770 000</p>
+        </div>
+        <div class="footer-social">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">FB</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">IN</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YT</a>
+        </div>
+        <div class="footer-meta">
+            <p>WDD 231 Class Project</p>
+            <p>Pemphero Douglass</p>
+            <p>&copy; <span id="currentyear"></span> Lilongwe Chamber of Commerce</p>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
+</body>
+</html>
