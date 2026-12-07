@@ -1,0 +1,154 @@
+{
+  "trails": [
+    {
+      "id": 1,
+      "name": "Sapitwa Peak",
+      "region": "Southern",
+      "difficulty": "Hard",
+      "distance": "18 km",
+      "elevation": "3,002 m",
+      "image": "images/trail-01.webp",
+      "summary": "The highest peak in Malawi on Mount Mulanje, featuring granite slabs and misty mountain huts."
+    },
+    {
+      "id": 2,
+      "name": "Zomba Plateau Chingwe's Hole",
+      "region": "Southern",
+      "difficulty": "Moderate",
+      "distance": "9 km",
+      "elevation": "1,800 m",
+      "image": "images/trail-02.webp",
+      "summary": "A scenic forest walk leading to a deep natural limestone chasm overlooking the Shire Valley."
+    },
+    {
+      "id": 3,
+      "name": "Nkhoma Mountain Loop",
+      "region": "Central",
+      "difficulty": "Moderate",
+      "distance": "7 km",
+      "elevation": "1,750 m",
+      "image": "images/trail-03.webp",
+      "summary": "A popular rocky climb south of Lilongwe with wide views of surrounding farmland and inselbergs."
+    },
+    {
+      "id": 4,
+      "name": "Ntchisi Forest Reserve Trail",
+      "region": "Central",
+      "difficulty": "Easy",
+      "distance": "5 km",
+      "elevation": "1,640 m",
+      "image": "images/trail-04.webp",
+      "summary": "One of the last remaining indigenous rainforests in Malawi, known for giant strangler figs and birdlife."
+    },
+    {
+      "id": 5,
+      "name": "Nyika Chelinda Escarpment",
+      "region": "Northern",
+      "difficulty": "Moderate",
+      "distance": "12 km",
+      "elevation": "2,300 m",
+      "image": "images/trail-05.webp",
+      "summary": "Rolling montane grasslands where hikers regularly spot roan antelope, zebra, and wildflowers."
+    },
+    {
+      "id": 6,
+      "name": "Dzalanyama Ranch Forest Walk",
+      "region": "Central",
+      "difficulty": "Easy",
+      "distance": "6 km",
+      "elevation": "1,500 m",
+      "image": "images/trail-06.webp",
+      "summary": "Quiet miombo woodland trails along rocky streams just outside Lilongwe."
+    },
+    {
+      "id": 7,
+      "name": "Chambe Basin Path",
+      "region": "Southern",
+      "difficulty": "Hard",
+      "distance": "14 km",
+      "elevation": "2,550 m",
+      "image": "images/trail-07.webp",
+      "summary": "A steep ascent up the west face of Mulanje leading to cedar forests and old forestry huts."
+    },
+    {
+      "id": 8,
+      "name": "Livingstonia Manchewe Falls",
+      "region": "Northern",
+      "difficulty": "Easy",
+      "distance": "4 km",
+      "elevation": "1,100 m",
+      "image": "images/trail-08.webp",
+      "summary": "A short, lush hike to the highest waterfall in Malawi with views down to Lake Malawi."
+    },
+    {
+      "id": 9,
+      "name": "Dedza Mountain Summit",
+      "region": "Central",
+      "difficulty": "Moderate",
+      "distance": "8 km",
+      "elevation": "2,198 m",
+      "image": "images/trail-09.webp",
+      "summary": "A steady climb through pine plantations to a radio tower ridge overlooking Mozambique."
+    },
+    {
+      "id": 10,
+      "name": "Mount Waller (Chombe) Climb",
+      "region": "Northern",
+      "difficulty": "Hard",
+      "distance": "11 km",
+      "elevation": "1,350 m",
+      "image": "images/trail-10.webp",
+      "summary": "A flat-topped sandstone mountain rising sharply above the northern shore of Lake Malawi."
+    },
+    {
+      "id": 11,
+      "name": "Mulanje Dziwe la Nkhalamba",
+      "region": "Southern",
+      "difficulty": "Easy",
+      "distance": "3 km",
+      "elevation": "950 m",
+      "image": "images/trail-11.webp",
+      "summary": "A short riverside walk to clear natural rock pools and small waterfalls at the base of Mulanje."
+    },
+    {
+      "id": 12,
+      "name": "Chongoni Rock Art Trail",
+      "region": "Central",
+      "difficulty": "Easy",
+      "distance": "5 km",
+      "elevation": "1,600 m",
+      "image": "images/trail-12.webp",
+      "summary": "A cultural hike through granite hills visiting ancient Chewa and BaTwa rock paintings."
+    },
+    {
+      "id": 13,
+      "name": "Viphya Rubber Plantation Ridge",
+      "region": "Northern",
+      "difficulty": "Moderate",
+      "distance": "10 km",
+      "elevation": "1,700 m",
+      "image": "images/trail-13.webp",
+      "summary": "Highland ridge trails south of Mzuzu offering cool weather and quiet dirt tracks."
+    },
+    {
+      "id": 14,
+      "name": "Michiru Mountain Conservation Trail",
+      "region": "Southern",
+      "difficulty": "Moderate",
+      "distance": "6 km",
+      "elevation": "1,470 m",
+      "image": "images/trail-14.webp",
+      "summary": "Located near Blantyre, this ridge walk passes through protected woodland with city views."
+    },
+    {
+      "id": 15,
+      "name": "Kaning'ina Hills Traverse",
+      "region": "Northern",
+      "difficulty": "Moderate",
+      "distance": "9 km",
+      "elevation": "1,520 m",
+      "image": "images/trail-15.webp",
+      "summary": "A scenic forest reserve trail east of Mzuzu linking valleys and rocky viewpoints."
+    }
+  ]
+}

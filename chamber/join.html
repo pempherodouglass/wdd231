@@ -4,17 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Join | Lilongwe Chamber of Commerce</title>
-  <meta name="description" content="Apply to become a member of the Lilongwe Chamber of Commerce. Choose from Non-Profit, Bronze, Silver, or Gold membership levels.">
+  <meta name="description" content="Membership application page for the Lilongwe Chamber of Commerce.">
   <meta name="author" content="Pemphero Douglass">
   <link rel="icon" href="favicon.ico">
   <meta property="og:title" content="Join | Lilongwe Chamber of Commerce">
-  <meta property="og:description" content="Submit your membership application to join the Lilongwe Chamber of Commerce.">
-  <meta property="og:image" content="https://pempherodouglass.github.io/wdd231/chamber/images/lilongwe.jpg">
-  <meta property="og:image:alt" content="Lilongwe Chamber of Commerce">
-  <meta property="og:url" content="https://pempherodouglass.github.io/wdd231/chamber/join.html">
-  <meta property="og:site_name" content="Lilongwe Chamber of Commerce">
   <meta property="og:type" content="website">
- <link rel="preconnect" href="https://fonts.googleapis.com">
+  <meta property="og:image" content="https://pempherodouglass.github.io/wdd231/chamber/images/lilongwe.jpg">
+  <meta property="og:url" content="https://pempherodouglass.github.io/wdd231/chamber/join.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/normalize.css">
@@ -32,7 +29,7 @@
           <span class="brand-subtitle">Chamber of Commerce</span>
         </div>
       </div>
-      <button id="menu-button" aria-label="Open Navigation Menu" aria-expanded="false">☰</button>
+      <button id="menu-button" aria-label="Menu">☰</button>
     </div>
     <nav id="primary-nav">
       <ul>
@@ -47,53 +44,44 @@
   <main>
     <section class="page-banner">
       <h1>Join the Lilongwe Chamber of Commerce</h1>
-      <p>Become a member of the Lilongwe Chamber of Commerce and grow your business network.</p>
+      <p>Complete the form below to apply for chamber membership.</p>
     </section>
 
     <div class="join-container">
       <section class="form-box">
-        <h2>Membership Application Form</h2>
+        <h2>Membership Application</h2>
         <form method="get" action="thankyou.html" class="join-form">
           <label>First Name
-            <input type="text" name="fname" title="Enter your first name" autocomplete="given-name" required>
+            <input type="text" name="fname" title="First Name" autocomplete="given-name" required>
           </label>
-
           <label>Last Name
-            <input type="text" name="lname" title="Enter your last name" autocomplete="family-name" required>
+            <input type="text" name="lname" title="Last Name" autocomplete="family-name" required>
           </label>
-
           <label>Organizational Title
-            <input type="text" name="title" title="Enter your title (at least 7 letters, spaces, or hyphens)" autocomplete="organization-title" pattern="[A-Za-z\- ]{7,}">
+            <input type="text" name="title" title="Your position or title (minimum 7 letters, spaces, or hyphens)" autocomplete="organization-title" pattern="[A-Za-z\- ]{7,}">
           </label>
-
           <label>Email Address
-            <input type="email" name="email" title="Enter your email address" autocomplete="email" placeholder="example@business.mw" required>
+            <input type="email" name="email" title="Email Address" autocomplete="email" placeholder="name@gmail.com" required>
           </label>
-
           <label>Mobile Phone Number
-            <input type="tel" name="phone" title="Enter your mobile phone number" autocomplete="tel" required>
+            <input type="tel" name="phone" title="Mobile Phone Number" autocomplete="tel" required>
           </label>
-
           <label>Business / Organization Name
-            <input type="text" name="business" title="Enter your business or organization name" autocomplete="organization" required>
+            <input type="text" name="business" title="Business or Organization Name" autocomplete="organization" required>
           </label>
-
           <label>Membership Level
-            <select name="membership" title="Choose a membership level" required>
-              <option value="" disabled selected>Select a level...</option>
+            <select name="membership" title="Membership Level" required>
+              <option value="" disabled selected>Select a membership level...</option>
               <option value="np">NP Membership (Non-Profit - No Fee)</option>
               <option value="bronze">Bronze Membership</option>
               <option value="silver">Silver Membership</option>
               <option value="gold">Gold Membership</option>
             </select>
           </label>
-
           <label>Business / Organization Description
-            <textarea name="description" title="Describe your business or organization" rows="4"></textarea>
+            <textarea name="description" title="Tell us about your business or organization" rows="4"></textarea>
           </label>
-
           <input type="hidden" name="timestamp" id="timestamp">
-
           <input type="submit" value="Apply for Membership">
         </form>
       </section>
@@ -103,25 +91,25 @@
 
         <div class="level-card">
           <h3>Non-Profit Membership</h3>
-          <p>For registered non-profit and community organizations.</p>
+          <p>For non-profit and community organizations. No annual fee.</p>
           <a href="#" class="info-link" data-modal="np-modal">Learn More</a>
         </div>
 
         <div class="level-card">
           <h3>Bronze Membership</h3>
-          <p>Great for small businesses getting started in Lilongwe.</p>
+          <p>Basic membership for small businesses in Lilongwe.</p>
           <a href="#" class="info-link" data-modal="bronze-modal">Learn More</a>
         </div>
 
         <div class="level-card">
           <h3>Silver Membership</h3>
-          <p>Added visibility, training sessions, and event discounts.</p>
+          <p>Extra promotion, training access, and event discounts.</p>
           <a href="#" class="info-link" data-modal="silver-modal">Learn More</a>
         </div>
 
         <div class="level-card">
           <h3>Gold Membership</h3>
-          <p>Top spotlight advertising and full chamber benefits.</p>
+          <p>Full benefits including home page spotlight ads.</p>
           <a href="#" class="info-link" data-modal="gold-modal">Learn More</a>
         </div>
       </section>
@@ -131,9 +119,8 @@
       <h3>Non-Profit (NP) Membership</h3>
       <p><strong>Cost:</strong> Free</p>
       <ul>
-        <li>Listing in the online business directory</li>
-        <li>Invitations to monthly networking events</li>
-        <li>Access to community partnership meetings</li>
+        <li>Listing in our business directory</li>
+        <li>Monthly networking meetings</li>
       </ul>
       <button type="button" class="close-btn">Close</button>
     </dialog>
@@ -142,9 +129,9 @@
       <h3>Bronze Membership</h3>
       <p><strong>Cost:</strong> MWK 150,000 / year</p>
       <ul>
-        <li>All Non-Profit membership benefits</li>
-        <li>Directory listing with company logo and website link</li>
-        <li>10% discount on chamber workshops and events</li>
+        <li>All Non-Profit benefits</li>
+        <li>Directory listing with logo and website link</li>
+        <li>10% discount on chamber events</li>
       </ul>
       <button type="button" class="close-btn">Close</button>
     </dialog>
@@ -153,9 +140,9 @@
       <h3>Silver Membership</h3>
       <p><strong>Cost:</strong> MWK 350,000 / year</p>
       <ul>
-        <li>All Bronze membership benefits</li>
-        <li>Home page member spotlight rotation</li>
-        <li>25% discount on training sessions and trade expos</li>
+        <li>All Bronze benefits</li>
+        <li>Home page spotlight rotation</li>
+        <li>25% discount on training workshops</li>
       </ul>
       <button type="button" class="close-btn">Close</button>
     </dialog>
@@ -164,10 +151,10 @@
       <h3>Gold Membership</h3>
       <p><strong>Cost:</strong> MWK 750,000 / year</p>
       <ul>
-        <li>All Silver membership benefits</li>
-        <li>Featured home page spotlight placement</li>
-        <li>50% discount on event sponsorships and VIP seating</li>
-        <li>Free booth at the annual Lilongwe Business Expo</li>
+        <li>All Silver benefits</li>
+        <li>Featured home page spotlight</li>
+        <li>50% off event sponsorships</li>
+        <li>Free booth at the annual business expo</li>
       </ul>
       <button type="button" class="close-btn">Close</button>
     </dialog>
@@ -176,15 +163,15 @@
   <footer>
     <div class="footer-info">
       <p class="footer-heading">Lilongwe Chamber of Commerce</p>
-      <p>102 Capital City Way, Area 49</p>
+      <p>City Centre, Area 13</p>
       <p>Lilongwe, Malawi</p>
       <p>info@lilongwechamber.org</p>
       <p>+265 1 770 000</p>
     </div>
     <div class="footer-social">
-      <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">FB</a>
-      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">IN</a>
-      <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YT</a>
+      <a href="https://facebook.com" target="_blank">FB</a>
+      <a href="https://linkedin.com" target="_blank">IN</a>
+      <a href="https://youtube.com" target="_blank">YT</a>
     </div>
     <div class="footer-meta">
       <p>WDD 231 Class Project</p>

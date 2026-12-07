@@ -1,36 +1,34 @@
-const menuButton = document.querySelector('#menu-button');
-const primaryNav = document.querySelector('#primary-nav');
+let menuBtn = document.getElementById('menu-button');
+let nav = document.getElementById('primary-nav');
 
-menuButton.addEventListener('click', () => {
-  primaryNav.classList.toggle('open');
-  const isOpen = primaryNav.classList.contains('open');
-  menuButton.setAttribute('aria-expanded', isOpen);
-  menuButton.textContent = isOpen ? '✕' : '☰';
+menuBtn.addEventListener('click', function () {
+  nav.classList.toggle('open');
+  if (nav.classList.contains('open')) {
+    menuBtn.textContent = '✕';
+  } else {
+    menuBtn.textContent = '☰';
+  }
 });
 
-document.querySelector('#currentyear').textContent = new Date().getFullYear();
-document.querySelector('#lastModified').textContent = `Last Modified: ${document.lastModified}`;
+let year = new Date().getFullYear();
+document.getElementById('currentyear').textContent = year;
+document.getElementById('lastModified').textContent = 'Last Modified: ' + document.lastModified;
 
-// Set hidden timestamp when the page loads
-const timestampField = document.querySelector('#timestamp');
-timestampField.value = new Date().toLocaleString();
+let now = new Date();
+document.getElementById('timestamp').value = now.toLocaleString();
 
-// Open modals when Learn More links are clicked
-const infoLinks = document.querySelectorAll('.info-link');
-infoLinks.forEach((link) => {
-  link.addEventListener('click', (e) => {
+let links = document.querySelectorAll('.info-link');
+for (let i = 0; i < links.length; i++) {
+  links[i].addEventListener('click', function (e) {
     e.preventDefault();
-    const modalId = link.getAttribute('data-modal');
-    const modal = document.getElementById(modalId);
-    modal.showModal();
+    let modalName = this.getAttribute('data-modal');
+    document.getElementById(modalName).showModal();
   });
-});
+}
 
-// Close modals when Close button is clicked
-const closeButtons = document.querySelectorAll('.close-btn');
-closeButtons.forEach((button) => {
-  button.addEventListener('click', () => {
-    const modal = button.closest('dialog');
-    modal.close();
+let closeButtons = document.querySelectorAll('.close-btn');
+for (let i = 0; i < closeButtons.length; i++) {
+  closeButtons[i].addEventListener('click', function () {
+    this.parentElement.close();
   });
-});
+}

@@ -1,3 +1,4 @@
+/* small.css */
 :root {
   --primary-color: #143642;
   --secondary-color: #006d77;
@@ -23,7 +24,7 @@ h1, h2, h3 {
   margin-top: 0;
 }
 
-/* Header and Navigation */
+/* header */
 header {
   background-color: var(--primary-color);
   color: #ffffff;
@@ -35,13 +36,13 @@ header {
   justify-content: space-between;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 14px 16px;
+  padding: 12px 15px;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
 
 .brand img {
@@ -96,11 +97,11 @@ nav ul {
 
 nav a {
   display: block;
-  padding: 14px 16px;
+  padding: 12px 15px;
   color: #ffffff;
   text-decoration: none;
-  font-weight: 600;
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-weight: bold;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 nav a:hover,
@@ -109,19 +110,18 @@ nav a.active {
   color: var(--primary-color);
 }
 
-/* Main Content & Hero */
+/* main */
 main {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 20px 16px;
+  padding: 20px 15px;
 }
 
 .hero {
   position: relative;
-  margin-bottom: 24px;
+  margin-bottom: 20px;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
 
 .hero img {
@@ -132,12 +132,12 @@ main {
 
 .hero-overlay {
   position: absolute;
-  bottom: 16px;
-  left: 16px;
-  right: 16px;
+  bottom: 15px;
+  left: 15px;
+  right: 15px;
   background-color: rgba(20, 54, 66, 0.85);
   color: #ffffff;
-  padding: 16px;
+  padding: 15px;
   border-radius: 6px;
   text-align: center;
 }
@@ -161,12 +161,12 @@ main {
   opacity: 0.9;
 }
 
-/* Home Page Sections */
+/* home */
 .home-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 20px;
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 .events-card,
@@ -177,7 +177,6 @@ main {
   border: 1px solid var(--border-color);
   border-radius: 8px;
   padding: 20px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
 }
 
 .events-card h2,
@@ -189,11 +188,11 @@ main {
   color: var(--primary-color);
   border-bottom: 2px solid var(--accent-color);
   padding-bottom: 6px;
-  margin-bottom: 16px;
+  margin-bottom: 15px;
 }
 
 .event-item {
-  margin-bottom: 16px;
+  margin-bottom: 15px;
   padding-bottom: 12px;
   border-bottom: 1px solid var(--border-color);
 }
@@ -213,13 +212,13 @@ main {
 .weather-card hr {
   border: 0;
   border-top: 1px solid var(--border-color);
-  margin: 16px 0;
+  margin: 15px 0;
 }
 
 .current-weather-row {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 15px;
 }
 
 .weather-forecast {
@@ -235,16 +234,17 @@ main {
   border-bottom: 1px dashed var(--border-color);
 }
 
-.spotlight-container {
+.spotlight-container,
+#spotlight-container {
   display: grid;
   grid-template-columns: 1fr;
   gap: 20px;
 }
 
-/* Directory & Spotlight Cards */
+/* directory */
 .page-banner {
   text-align: center;
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 .page-banner h1 {
@@ -254,7 +254,7 @@ main {
 }
 
 .page-banner p {
-  margin: 0 0 16px;
+  margin: 0 0 15px;
   font-size: 0.95rem;
 }
 
@@ -264,11 +264,11 @@ main {
 }
 
 .view-toggle button {
-  padding: 8px 18px;
+  padding: 8px 16px;
   border: 2px solid var(--primary-color);
   background-color: #ffffff;
   color: var(--primary-color);
-  font-weight: 600;
+  font-weight: bold;
   border-radius: 5px;
   cursor: pointer;
 }
@@ -280,7 +280,7 @@ main {
 
 #directory-container.grid-view {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: 1fr;
   gap: 20px;
 }
 
@@ -291,7 +291,6 @@ main {
   border-radius: 8px;
   padding: 20px;
   text-align: center;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -323,7 +322,7 @@ main {
 .spotlight-card a {
   margin-top: 8px;
   color: var(--secondary-color);
-  font-weight: 600;
+  font-weight: bold;
 }
 
 .membership-tag {
@@ -338,7 +337,6 @@ main {
   border: 1px solid var(--border-color);
 }
 
-/* Directory List View */
 #directory-container.list-view {
   display: flex;
   flex-direction: column;
@@ -349,7 +347,7 @@ main {
 }
 
 #directory-container.list-view .member-card {
-  padding: 14px 16px;
+  padding: 12px 15px;
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -361,11 +359,11 @@ main {
   display: none;
 }
 
-/* Join Page */
+/* join */
 .join-container {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 24px;
+  gap: 20px;
 }
 
 .join-form {
@@ -377,7 +375,7 @@ main {
 .join-form label {
   display: flex;
   flex-direction: column;
-  font-weight: 600;
+  font-weight: bold;
   gap: 5px;
 }
 
@@ -423,11 +421,11 @@ main {
   opacity: 0.9;
 }
 
-/* Membership Cards & Modals */
+/* cards and modals */
 .cards-box {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 15px;
 }
 
 @keyframes fadeIn {
@@ -447,7 +445,6 @@ main {
   border-left: 5px solid var(--secondary-color);
   border-radius: 8px;
   padding: 20px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
   animation: fadeIn 0.6s ease-out;
 }
 
@@ -457,7 +454,7 @@ main {
 }
 
 .level-card p {
-  margin: 0 0 14px;
+  margin: 0 0 12px;
   font-size: 0.95rem;
 }
 
@@ -468,7 +465,7 @@ main {
   background-color: var(--primary-color);
   color: #ffffff;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: bold;
   border: none;
   border-radius: 5px;
   cursor: pointer;
@@ -482,7 +479,7 @@ main {
 .level-modal {
   border: 1px solid var(--border-color);
   border-radius: 8px;
-  padding: 24px;
+  padding: 20px;
   max-width: 450px;
   width: 90%;
   background-color: #ffffff;
@@ -493,7 +490,7 @@ main {
   color: var(--primary-color);
   border-bottom: 2px solid var(--accent-color);
   padding-bottom: 6px;
-  margin-bottom: 16px;
+  margin-bottom: 15px;
 }
 
 .level-modal::backdrop {
@@ -501,33 +498,33 @@ main {
 }
 
 .close-btn {
-  margin-top: 16px;
+  margin-top: 15px;
 }
 
-/* Thank You Page */
+/* thank you page */
 .thankyou-box {
   max-width: 650px;
   margin: 0 auto;
 }
 
-.results {
+#results {
   background-color: var(--bg-color);
   border: 1px solid var(--border-color);
   border-radius: 6px;
-  padding: 16px;
+  padding: 15px;
   margin-bottom: 20px;
 }
 
-.results p {
+#results p {
   margin: 6px 0;
 }
 
-/* Footer */
+/* footer */
 footer {
   background-color: var(--primary-color);
   color: #ffffff;
-  padding: 24px 16px;
-  margin-top: 32px;
+  padding: 25px 15px;
+  margin-top: 30px;
   display: flex;
   flex-direction: column;
   gap: 20px;

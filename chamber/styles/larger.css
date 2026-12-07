@@ -1,87 +1,86 @@
 @media only screen and (min-width: 768px) {
-    header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding: 0.5rem 2rem;
-    }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+  }
 
-    .header-top {
-        margin: 0;
-        padding: 0.5rem 0;
-    }
+  .header-top {
+    margin: 0;
+    padding: 5px 0;
+  }
 
-    #menu-button {
-        display: none;
-    }
+  #menu-button {
+    display: none;
+  }
 
-    nav {
-        display: block;
-        background-color: transparent;
-    }
+  nav {
+    display: block;
+    background-color: transparent;
+  }
 
-    nav ul {
-        display: flex;
-        gap: 0.5rem;
-    }
+  nav ul {
+    display: flex;
+    gap: 10px;
+  }
 
-    nav ul li a {
-        border-top: none;
-        padding: 0.6rem 1.1rem;
-        border-radius: 5px;
-    }
+  nav ul li a {
+    border-top: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+  }
 
-    .page-banner h1 {
-        font-size: 2rem;
-    }
+  .page-banner h1 {
+    font-size: 2rem;
+  }
 
-    #directory-container.list-view .member-card {
-        display: grid;
-        grid-template-columns: 2fr 2fr 1.3fr 1.2fr 1fr;
-        align-items: center;
-        gap: 0.75rem;
-        padding: 0.85rem 1.25rem;
-    }
+  #directory-container.list-view .member-card {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+  }
 
-    #directory-container.list-view .member-card h2,
-    #directory-container.list-view .member-card p,
-    #directory-container.list-view .member-card a,
-    #directory-container.list-view .membership-tag {
-        margin: 0;
-    }
+  #directory-container.list-view .member-card h2,
+  #directory-container.list-view .member-card p,
+  #directory-container.list-view .member-card a,
+  #directory-container.list-view .membership-tag {
+    margin: 0;
+  }
 
-    .hero-overlay {
-        bottom: 2rem;
-        left: 2rem;
-        right: auto;
-        max-width: 450px;
-        text-align: left;
-        padding: 1.5rem;
-    }
+  .hero-overlay {
+    bottom: 30px;
+    left: 30px;
+    right: auto;
+    max-width: 450px;
+    text-align: left;
+    padding: 20px;
+  }
 
-    .hero-overlay h1 {
-        font-size: 1.75rem;
-    }
+  .hero-overlay h1 {
+    font-size: 1.7rem;
+  }
 
-    .home-grid {
-        grid-template-columns: 2fr 1fr;
-    }
+  .home-grid {
+    grid-template-columns: 2fr 1fr;
+  }
 
-    .spotlight-container,
-    #spotlight-container {
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    }
+  #spotlight-container {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
 
-    .join-container {
-        grid-template-columns: 1.3fr 1fr;
-        align-items: start;
-    }
+  .join-container {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+  }
 
-    footer {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        text-align: left;
-        padding: 2rem;
-    }
+  footer {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    padding: 25px 30px;
+  }
 }

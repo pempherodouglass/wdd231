@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trail Directory | Warm Heart Trails</title>
+  <meta name="description" content="Filter and explore 15 hiking trails across Northern, Central, and Southern Malawi.">
+  <meta name="author" content="pemphero douglass">
+  <meta property="og:title" content="Trail Directory | Warm Heart Trails">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://pempherodouglass.github.io/wdd231/finalproject/images/hero-mulanje.webp">
+  <meta property="og:url" content="https://pempherodouglass.github.io/wdd231/finalproject/trails.html">
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/large.css" media="(min-width: 768px)">
+  <script src="scripts/navigation.js" defer></script>
+  <script type="module" src="scripts/trails.js"></script>
+</head>
+<body>
+  <header>
+    <div class="logo-box">
+      <span class="site-name">Warm Heart Trails</span>
+    </div>
+    <button id="ham-btn" aria-label="Open Navigation Menu" aria-expanded="false">&#9776;</button>
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="trails.html" class="active">Trails</a></li>
+        <li><a href="plan.html">Plan a Hike</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Malawi Trail Directory</h1>
+    <p id="visit-msg" class="status-note"></p>
+
+    <div class="filter-bar">
+      <label for="region-select">Filter by Region:</label>
+      <select id="region-select">
+        <option value="All">All Regions</option>
+        <option value="Northern">Northern Region</option>
+        <option value="Central">Central Region</option>
+        <option value="Southern">Southern Region</option>
+      </select>
+    </div>
+
+    <div id="trail-cards" class="cards-grid"></div>
+
+    <dialog id="trail-dialog">
+      <div id="dialog-body"></div>
+      <button id="close-dialog" class="cta-btn">Close Details</button>
+    </dialog>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Your Name | Lilongwe, Malawi | WDD 231</p>
+    <p>
+      <a href="attributions.html">Attributions</a> | 
+      <a href="https://youtu.be" target="_blank" rel="noopener">Project Demo Video</a>
+    </p>
+  </footer>
+</body>
+</html>

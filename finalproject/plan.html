@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan a Hike | Warm Heart Trails</title>
+  <meta name="description" content="Request trail maps, local guide info, or submit a hike plan in Malawi.">
+  <meta name="author" content="pemphero douglass">
+  <meta property="og:title" content="Plan a Hike | Warm Heart Trails">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://pempherodouglass.github.io/wdd231/finalproject/images/hero-mulanje.webp">
+  <meta property="og:url" content="https://pempherodouglass.github.io/wdd231/finalproject/plan.html">
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/large.css" media="(min-width: 768px)">
+  <script src="scripts/navigation.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo-box">
+      <span class="site-name">Warm Heart Trails</span>
+    </div>
+    <button id="ham-btn" aria-label="Open Navigation Menu" aria-expanded="false">&#9776;</button>
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="trails.html">Trails</a></li>
+        <li><a href="plan.html" class="active">Plan a Hike</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Plan Your Next Hike</h1>
+    <p>Fill out the form below to request a trail packet or connect with a local hiking group.</p>
+
+    <form method="get" action="thankyou.html" class="hike-form">
+      <label>Full Name *
+        <input type="text" name="fullname" required autocomplete="name">
+      </label>
+
+      <label>Email Address *
+        <input type="email" name="email" required placeholder="name@example.com" autocomplete="email">
+      </label>
+
+      <label>Preferred Region *
+        <select name="region" required>
+          <option value="" disabled selected>Select a region...</option>
+          <option value="Northern">Northern Region (Nyika / Livingstonia)</option>
+          <option value="Central">Central Region (Lilongwe / Dedza / Ntchisi)</option>
+          <option value="Southern">Southern Region (Mulanje / Zomba / Blantyre)</option>
+        </select>
+      </label>
+
+      <label>Experience Level
+        <select name="experience">
+          <option value="Beginner">Beginner (Easy trails)</option>
+          <option value="Intermediate">Intermediate (Moderate climbs)</option>
+          <option value="Advanced">Advanced (Full-day mountain peaks)</option>
+        </select>
+      </label>
+
+      <label>Target Hike Date *
+        <input type="date" name="hikedate" required>
+      </label>
+
+      <label>Notes or Questions
+        <textarea name="notes" rows="4" placeholder="Tell us about your group size or gear needs..."></textarea>
+      </label>
+
+      <button type="submit" class="cta-btn">Submit Hike Request</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> pemphero douglass | Lilongwe, Malawi | WDD 231</p>
+    <p>
+      <a href="attributions.html">Attributions</a> | 
+      <a href="https://youtu.be" target="_blank" rel="noopener">Project Demo Video</a>
+    </p>
+  </footer>
+</body>
+</html>
