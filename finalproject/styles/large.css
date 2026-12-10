@@ -1,3 +1,4 @@
+@media only screen and (min-width: 768px) {
 #ham-btn {
   display: none;
 }
@@ -25,4 +26,5 @@ nav a {
 
 .cards-grid {
   grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+}
 }
