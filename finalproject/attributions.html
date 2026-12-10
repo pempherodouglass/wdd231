@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://pempherodouglass.github.io/wdd231/finalproject/images/hero-mulanje.webp">
   <meta property="og:url" content="https://pempherodouglass.github.io/wdd231/finalproject/attributions.html">
-  <link rel="icon" href="images/favicon.ico">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -20,12 +20,38 @@
   <script src="scripts/navigation.js" defer></script>
 </head>
 <body>
-  <h1>Resource Attributions</h1>
-  <p>Trail elevation and distance data compiled from Malawi Department of Forestry and Mount Mulanje Conservation Trust public guides.</p>
-  <ul>
-    <li>Hero and trail photographs sourced from Unsplash and Wikimedia Commons (Creative Commons Attribution).</li>
-    <li>Custom favicon created by Pemphero Douglass.</li>
-  </ul>
-  <p><a href="index.html">Return to Home Page</a></p>
+  <header>
+    <div class="logo-box">
+      <span class="site-name">Warm Heart Trails</span>
+    </div>
+    <button id="ham-btn" aria-label="Open Navigation Menu" aria-expanded="false">☰</button>
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="trails.html">Trails</a></li>
+        <li><a href="plan.html">Plan a Hike</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Resource Attributions</h1>
+    <p>Trail elevation and distance data compiled from Malawi Department of Forestry and Mount Mulanje Conservation Trust public guides.</p>
+    <ul>
+      <li>Hero and trail photographs sourced from Unsplash and Wikimedia Commons (Creative Commons Attribution).</li>
+      <li>Custom favicon created by Pemphero Douglass.</li>
+    </ul>
+    <p><a href="index.html" class="cta-btn">Return to Home Page</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Pemphero Douglass | Lilongwe, Malawi | WDD 231</p>
+    <p>
+      <a href="attributions.html">Attributions</a> | 
+      <a href="https://screenpal.com" target="_blank" rel="noopener">Project Demo Video</a>
+    </p>
+  </footer>
 </body>
+</html>
+
 </html>
